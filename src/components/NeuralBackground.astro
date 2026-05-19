@@ -3,7 +3,9 @@
 <canvas
   id="neural-canvas"
   class="fixed inset-0 w-screen h-[100dvh] pointer-events-none opacity-100 z-0"
+  style="will-change: transform; transform: translateZ(0);"
 ></canvas>
+
 
 
 
@@ -18,9 +20,10 @@
     let nodes = [];
     let mouse = { x: -1000, y: -1000 };
 
-    const NODE_COUNT = 90;
-    const CONNECT_DIST = 150;
+    const NODE_COUNT = 60;
+    const CONNECT_DIST = 140;
     const MOUSE_RADIUS = 180;
+
 
     function resize() {
       const dpr = window.devicePixelRatio || 1;
@@ -89,7 +92,8 @@
 
     init();
     tick();
-    window.addEventListener('resize', init);
+    window.addEventListener('resize', resize);
+    window.addEventListener('orientationchange', resize);
     window.addEventListener('mousemove', (e) => {
       const rect = canvas.getBoundingClientRect();
       mouse.x = e.clientX - rect.left;

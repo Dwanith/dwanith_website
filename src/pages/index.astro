@@ -45,13 +45,6 @@ const navItems = [
   <!-- HERO -->
   <section id="top" class="relative min-h-screen flex items-center overflow-hidden">
 
-    <div
-      aria-hidden="true"
-      class="pointer-events-none absolute right-[-2rem] top-1/2 -translate-y-1/2 font-serif italic text-[10rem] sm:text-[14rem] md:text-[28rem] leading-none text-white/[0.025] select-none"
-
-    >
-      &lt;/&gt;
-    </div>
 
     <div class="relative z-10 px-6 max-w-6xl mx-auto pt-32 pb-20 w-full">
       <p class="text-sm text-neutral-500 mb-6 tracking-widest uppercase">
@@ -93,7 +86,7 @@ const navItems = [
           aria-hidden="true"
           class="absolute inset-0 -m-6 rounded-full bg-yellow-200/8 blur-2xl pointer-events-none"
         ></div>
-        <div class="relative w-45 h-45 md:w-50 md:h-50 rounded-full overflow-hidden bg-neutral-900">
+        <div class="relative w-60 h-60 md:w-60 md:h-60 rounded-full overflow-hidden bg-neutral-900">
           <img
             src="/logos/dwanith.jpeg"
             alt="Dwanith Venkat Girish"
@@ -157,7 +150,6 @@ const navItems = [
     <div class="space-y-12 max-w-3xl mx-auto">
       {education.map((edu) => (
         <article class="flex flex-col sm:flex-row gap-6 sm:gap-10 items-start">
-
           <div class="shrink-0 w-45 h-45 rounded-lg flex items-center justify-center overflow-hidden">
             {edu.logo ? (
               <img
