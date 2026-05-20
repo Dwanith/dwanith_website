@@ -2,7 +2,7 @@
 ---
 <canvas
   id="neural-canvas"
-  class="fixed inset-0 w-screen h-[100dvh] pointer-events-none opacity-100 z-0"
+  class="fixed inset-0 w-screen h-[100lvh] pointer-events-none opacity-100 z-0"
   style="will-change: transform; transform: translateZ(0);"
 ></canvas>
 
@@ -92,8 +92,14 @@
 
     init();
     tick();
-    window.addEventListener('resize', resize);
-    window.addEventListener('orientationchange', resize);
+    let resizeTimeout;
+    const debouncedResize = () => {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(resize, 150);
+    };
+    window.addEventListener('resize', debouncedResize);
+    window.addEventListener('orientationchange', debouncedResize);
+
     window.addEventListener('mousemove', (e) => {
       const rect = canvas.getBoundingClientRect();
       mouse.x = e.clientX - rect.left;

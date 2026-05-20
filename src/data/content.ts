@@ -90,17 +90,22 @@ export const experience = [
 ];
 
 export const projects = [
-  {
-    name: "Tank Talk",
-    subtitle: "Shark Tank Investment Prediction",
+
+    {
+    name: "Voltcast",
+    subtitle: "Full-Stack Energy Demand Platform",
     year: "2025",
-    stack: ["NLP", "Python", "Tensorflow", "Transformer", "GRU", "LSTM", "CNNs", "GloVe embeddings"],
+    stack: ["Python", "PyTorch", "XGBoost", "Docker", "AWS", "FastAPI"],
     summary:
-      "Predicting Shark Tank investment outcomes from sales-pitch transcripts using architectures such as GRU, LSTM, Transformer and CNN.",
+      "This project predicts the expected electricity demand of Washington, DC. using weather pattern related data. The product is deployed on AWS on EC2.",
     links: {
-      github: "https://github.com/Dwanith/Tank-Talk-An-NLP-approach-",
+      github: "https://github.com/Dwanith/voltcast",
     },
   },
+
+
+
+  
   
   {
     name: "Advancing Neural Network Pruning",
@@ -120,12 +125,35 @@ export const projects = [
     year: "2025",
     stack: ["PyTorch", "Computer Vision", "Deep Learning", "Optimization/Pruning"],
     summary:
-      "Applied Transfer-learning of CNN architectures on MNIST data for real-world anomaly detection, with L2-norm pruning for model optimization.",
+      "Engineered all VGG and ResNet models to detect and flag anomalous text on any printed label, optimized the models by pruning using L2 norm, and achieved 90% accuracy across models.",
     links: {
       github: "https://github.com/Dwanith/Prunomaly-A-computer-vision-project-using-deep-learning-",
     },
   },
 
+  {
+    name: "Tank Talk",
+    subtitle: "Shark Tank Investment Prediction",
+    year: "2025",
+    stack: ["NLP", "Python", "Tensorflow", "Transformer", "GRU", "LSTM", "CNNs", "GloVe embeddings"],
+    summary:
+      "Predicts Shark Tank investment outcomes from sales-pitch transcripts using architectures such as GRU, LSTM, Transformer and CNN with 80-85% accuracy across all models.",
+    links: {
+      github: "https://github.com/Dwanith/Tank-Talk-An-NLP-approach-",
+    },
+  },
+
+  {
+    name: "Edge Detection",
+    subtitle: "Classical computer vision pipeline",
+    year: "2024",
+    stack: ["OpenCV", "Python", "Computer Vision"],
+    summary:
+      "Implemented and compared six classical edge-detection algorithms — Sobel, Canny, CLAHE, Laplacian of Gaussian and SIFT — to compare edge detection results on brain MRI images.",
+    links: {
+      github: "https://github.com/Dwanith/Edge-detection-A-computer-vision-project-",
+    },
+  },
 
 
 
@@ -155,19 +183,6 @@ export const projects = [
   },
 
 
-
-
-  {
-    name: "Edge Detection",
-    subtitle: "Classical computer vision pipeline",
-    year: "2024",
-    stack: ["OpenCV", "Python", "Computer Vision"],
-    summary:
-      "Implemented and compared six classical edge-detection algorithms — Sobel, Canny, CLAHE, Laplacian of Gaussian and SIFT — to compare edge detection results on brain MRI images.",
-    links: {
-      github: "https://github.com/Dwanith/Edge-detection-A-computer-vision-project-",
-    },
-  },
 
 
   {
